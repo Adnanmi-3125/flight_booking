@@ -1,0 +1,32 @@
+[
+  {
+    "iata": "DFW",
+    "name": "Dallas/Fort Worth International",
+    "city": "Dallas",
+    "tz": "America/Chicago"
+  },
+  {
+    "iata": "SFO",
+    "name": "San Francisco International",
+    "city": "San Francisco",
+    "tz": "America/Los_Angeles"
+  },
+  {
+    "iata": "JFK",
+    "name": "John F. Kennedy International",
+    "city": "New York",
+    "tz": "America/New_York"
+  },
+  {
+    "iata": "ORD",
+    "name": "Chicago O'Hare International",
+    "city": "Chicago",
+    "tz": "America/Chicago"
+  },
+  {
+    "iata": "MIA",
+    "name": "Miami International",
+    "city": "Miami",
+    "tz": "America/New_York"
+  }
+]

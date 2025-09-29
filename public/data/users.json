@@ -1,0 +1,16 @@
+[
+  {
+    "id": "usr_1",
+    "firstName": "Alice",
+    "lastName": "Wong",
+    "dob": "1995-04-12",
+    "email": "alice@example.com"
+  },
+  {
+    "id": "usr_2",
+    "firstName": "Bob",
+    "lastName": "Johnson",
+    "dob": "1988-09-05",
+    "email": "bob@example.com"
+  }
+]

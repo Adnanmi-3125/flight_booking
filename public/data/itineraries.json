@@ -1,0 +1,33 @@
+[
+  {
+    "id": "iti_1",
+    "segments": [
+      "seg_1"
+    ],
+    "cabin": "ECONOMY",
+    "baseFareCents": 18000,
+    "taxesCents": 4500,
+    "totalCentsPerAdult": 22500
+  },
+  {
+    "id": "iti_2",
+    "segments": [
+      "seg_2",
+      "seg_3"
+    ],
+    "cabin": "ECONOMY",
+    "baseFareCents": 25000,
+    "taxesCents": 6000,
+    "totalCentsPerAdult": 31000
+  },
+  {
+    "id": "iti_3",
+    "segments": [
+      "seg_4"
+    ],
+    "cabin": "BUSINESS",
+    "baseFareCents": 35000,
+    "taxesCents": 8000,
+    "totalCentsPerAdult": 43000
+  }
+]

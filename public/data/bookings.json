@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bkg_1",
+    "itineraryId": "iti_1",
+    "passengers": [
+      {
+        "firstName": "Alice",
+        "lastName": "Wong",
+        "dob": "1995-04-12",
+        "email": "alice@example.com"
+      }
+    ],
+    "seats": [
+      {
+        "segmentId": "seg_1",
+        "seatId": "1A"
+      }
+    ],
+    "status": "HOLD",
+    "createdAt": "2025-09-23T14:00:00Z",
+    "expiresAt": "2025-09-23T14:20:00Z",
+    "priceCentsTotal": 22500
+  }
+]

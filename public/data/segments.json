@@ -1,0 +1,42 @@
+[
+  {
+    "id": "seg_1",
+    "carrier": "AA",
+    "flightNumber": "100",
+    "originIata": "DFW",
+    "destinationIata": "SFO",
+    "departUtc": "2025-10-20T13:00:00Z",
+    "arriveUtc": "2025-10-20T16:00:00Z",
+    "aircraft": "A321"
+  },
+  {
+    "id": "seg_2",
+    "carrier": "UA",
+    "flightNumber": "234",
+    "originIata": "JFK",
+    "destinationIata": "ORD",
+    "departUtc": "2025-10-20T09:00:00Z",
+    "arriveUtc": "2025-10-20T10:45:00Z",
+    "aircraft": "B737"
+  },
+  {
+    "id": "seg_3",
+    "carrier": "DL",
+    "flightNumber": "455",
+    "originIata": "ORD",
+    "destinationIata": "SFO",
+    "departUtc": "2025-10-20T12:00:00Z",
+    "arriveUtc": "2025-10-20T14:30:00Z",
+    "aircraft": "B757"
+  },
+  {
+    "id": "seg_4",
+    "carrier": "AA",
+    "flightNumber": "700",
+    "originIata": "MIA",
+    "destinationIata": "JFK",
+    "departUtc": "2025-10-21T15:00:00Z",
+    "arriveUtc": "2025-10-21T18:00:00Z",
+    "aircraft": "A320"
+  }
+]

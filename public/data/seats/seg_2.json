@@ -1,0 +1,254 @@
+[
+  {
+    "segmentId": "seg_2",
+    "seatId": "1A",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "1B",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "1C",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "1D",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "1E",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "1F",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2A",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2B",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2C",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2D",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2E",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": true
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "2F",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3A",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3B",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3C",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3D",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3E",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "3F",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4A",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4B",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4C",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4D",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4E",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "4F",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5A",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5B",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5C",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5D",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5E",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "5F",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": true
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6A",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6B",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6C",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6D",
+    "cabin": "ECONOMY",
+    "isBlocked": true,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6E",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  },
+  {
+    "segmentId": "seg_2",
+    "seatId": "6F",
+    "cabin": "ECONOMY",
+    "isBlocked": false,
+    "isBooked": false
+  }
+]
